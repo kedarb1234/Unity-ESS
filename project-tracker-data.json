@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T07:57:03.509Z",
+    "updatedAt": "2026-12-04T08:00:02.293Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -288,7 +288,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "418kWh (x5)",
+      "sku": "418H (x5)",
       "notes": "",
       "completed": false,
       "completedOn": ""
@@ -305,7 +305,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "418kWh (H)x3",
+      "sku": "418H x3",
       "notes": "",
       "completed": false,
       "completedOn": ""
@@ -322,7 +322,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "261kWh (E)",
+      "sku": "261E",
       "notes": "",
       "completed": false,
       "completedOn": ""
@@ -339,7 +339,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "4180kWh",
+      "sku": "4180E",
       "notes": "",
       "completed": false,
       "completedOn": ""
@@ -356,7 +356,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "522kWh(x3)",
+      "sku": "522W(x3)",
       "notes": "",
       "completed": false,
       "completedOn": ""
