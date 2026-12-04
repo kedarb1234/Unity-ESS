@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T08:01:04.741Z",
+    "updatedAt": "2026-12-04T11:12:51.516Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -31,12 +31,12 @@
       "hoto": "✓",
       "diligence": "✓",
       "supply": "✓",
-      "installation": "",
-      "commissioning": "",
-      "sku": "PCS",
+      "installation": "✓",
+      "commissioning": "✓",
+      "sku": "2.5MW x3",
       "notes": "Installation is pending. (28th Oct)",
-      "completed": false,
-      "completedOn": ""
+      "completed": true,
+      "completedOn": "04.12.26"
     },
     {
       "id": "p3",
@@ -101,8 +101,8 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "261E (x1) - Elecnova",
-      "notes": "Request from client to do work outside scope (off-grid) (28 Oct)",
+      "sku": "261E (x1)",
+      "notes": "Asset on site",
       "completed": false,
       "completedOn": ""
     },
@@ -182,14 +182,14 @@
       "name": "Sunsure Energy (3)",
       "capacity": "PCS",
       "hoto": "KB",
-      "diligence": "",
-      "supply": "",
-      "installation": "",
-      "commissioning": "",
-      "sku": "2.5 MW PCS",
+      "diligence": "✓",
+      "supply": "✓",
+      "installation": "✓",
+      "commissioning": "✓",
+      "sku": "2.5 MW x1",
       "notes": "Supply is pending.",
-      "completed": false,
-      "completedOn": ""
+      "completed": true,
+      "completedOn": "04.12.26"
     },
     {
       "id": "p13",
@@ -203,7 +203,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "418kWh (x4) - Hexon",
+      "sku": "418H (x4)",
       "notes": "Supply is pending.",
       "completed": false,
       "completedOn": ""
@@ -217,13 +217,13 @@
       "capacity": "200",
       "hoto": "✓",
       "diligence": "✓",
-      "supply": "",
-      "installation": "",
-      "commissioning": "",
+      "supply": "✓",
+      "installation": "✓",
+      "commissioning": "✓",
       "sku": "128G (x2)",
-      "notes": "Payment yet to be received. supply pending..",
-      "completed": false,
-      "completedOn": ""
+      "notes": "Commissioned",
+      "completed": true,
+      "completedOn": "04.12.26"
     },
     {
       "id": "pmuy2giih8pxt",
@@ -544,6 +544,23 @@
       "installation": "",
       "commissioning": "",
       "sku": "261E",
+      "notes": "",
+      "completed": false,
+      "completedOn": ""
+    },
+    {
+      "id": "pmx8vv3x0uteq",
+      "status": "✓",
+      "site": "?",
+      "closedOn": "01.12.26",
+      "name": "WRS Energy",
+      "capacity": "418kWh",
+      "hoto": "",
+      "diligence": "",
+      "supply": "",
+      "installation": "",
+      "commissioning": "",
+      "sku": "418W",
       "notes": "",
       "completed": false,
       "completedOn": ""
