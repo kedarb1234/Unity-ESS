@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T08:00:02.293Z",
+    "updatedAt": "2026-12-04T08:01:04.741Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -220,7 +220,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "128kWh (x2) - GW",
+      "sku": "128G (x2)",
       "notes": "Payment yet to be received. supply pending..",
       "completed": false,
       "completedOn": ""
@@ -254,7 +254,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "418kWh x6",
+      "sku": "418H x6",
       "notes": "",
       "completed": false,
       "completedOn": ""
@@ -271,7 +271,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "418kWh (x3)",
+      "sku": "418H (x3)",
       "notes": "",
       "completed": false,
       "completedOn": ""
