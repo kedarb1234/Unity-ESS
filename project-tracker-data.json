@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T05:13:08.163Z",
-    "updatedBy": "Aman Khan"
+    "updatedAt": "2026-12-04T07:57:03.509Z",
+    "updatedBy": "Kedar"
   },
   "projects": [
     {
@@ -530,6 +530,23 @@
       "notes": "",
       "completed": true,
       "completedOn": "17.11.26"
+    },
+    {
+      "id": "pmx8ox92vqc02",
+      "status": "✓",
+      "site": "Amravati, MH",
+      "closedOn": "02.12.26",
+      "name": "Walmart",
+      "capacity": "261kWh",
+      "hoto": "",
+      "diligence": "",
+      "supply": "",
+      "installation": "",
+      "commissioning": "",
+      "sku": "261E",
+      "notes": "",
+      "completed": false,
+      "completedOn": ""
     }
   ],
   "inventory": [
