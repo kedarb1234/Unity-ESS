@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-04T11:12:51.516Z",
+    "updatedAt": "2026-12-04T11:13:33.449Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -112,14 +112,14 @@
       "site": "Hadapsar, MH",
       "closedOn": "",
       "name": "BU Bhandari Energy (1)",
-      "capacity": "3.291MWh",
+      "capacity": "522kWh",
       "hoto": "FB",
       "diligence": "",
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "418kWh (6), 261E (x3)",
-      "notes": "",
+      "sku": "261E (x2)",
+      "notes": "Payment Pending",
       "completed": false,
       "completedOn": ""
     },
@@ -153,7 +153,7 @@
       "installation": "",
       "commissioning": "",
       "sku": "261Kwh (x4) with STS- Elecnova",
-      "notes": "Supply is pending. It will reach after 10 nov. (28th Oct)",
+      "notes": "Asset on site I&C pending",
       "completed": false,
       "completedOn": ""
     },
