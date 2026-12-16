@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T12:10:00.972Z",
+    "updatedAt": "2026-12-16T12:10:45.573Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -562,6 +562,23 @@
       "commissioning": "",
       "sku": "418W",
       "notes": "with 125kW PCS",
+      "completed": false,
+      "completedOn": ""
+    },
+    {
+      "id": "pmxq39gau3ijj",
+      "status": "✓",
+      "site": "",
+      "closedOn": "",
+      "name": "Bijlee (Metlok)",
+      "capacity": "261",
+      "hoto": "",
+      "diligence": "",
+      "supply": "",
+      "installation": "",
+      "commissioning": "",
+      "sku": "261E",
+      "notes": "",
       "completed": false,
       "completedOn": ""
     }
