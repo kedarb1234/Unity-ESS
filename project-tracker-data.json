@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T12:18:25.620Z",
+    "updatedAt": "2026-12-16T12:20:55.421Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -588,13 +588,13 @@
       "id": "i1",
       "sku": "418H",
       "remarks": "In Port",
-      "stock": 14
+      "stock": 7
     },
     {
       "id": "i2",
       "sku": "257W",
       "remarks": "",
-      "stock": 2
+      "stock": 0
     },
     {
       "id": "i3",
@@ -612,19 +612,19 @@
       "id": "i5",
       "sku": "128G",
       "remarks": "with 5 MPPTs",
-      "stock": 16
+      "stock": 14
     },
     {
       "id": "i6",
       "sku": "261E",
-      "remarks": "",
-      "stock": 8
+      "remarks": "8 arriving tomorrow, 8 on the 30th",
+      "stock": 16
     },
     {
       "id": "i7",
       "sku": "261W",
       "remarks": "",
-      "stock": 16
+      "stock": 15
     }
   ],
   "invColumns": [
