@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T05:32:40.346Z",
-    "updatedBy": "Aman Khan"
+    "updatedAt": "2026-12-16T12:08:30.056Z",
+    "updatedBy": "Kedar"
   },
   "projects": [
     {
@@ -67,7 +67,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "418 W",
+      "sku": "418 W (x4)",
       "notes": "Swapnil is the PoC, supply pending (28 Oct)",
       "completed": false,
       "completedOn": ""
@@ -84,7 +84,7 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "418kWh - WG",
+      "sku": "418W (x6)",
       "notes": "COD (07.12.26)",
       "completed": false,
       "completedOn": ""
@@ -102,7 +102,7 @@
       "installation": "",
       "commissioning": "",
       "sku": "261E (x1)",
-      "notes": "Asset on site",
+      "notes": "Commissioning Pending",
       "completed": false,
       "completedOn": ""
     },
@@ -152,8 +152,8 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "261Kwh (x4) with STS- Elecnova",
-      "notes": "Asset on site I&C pending",
+      "sku": "261E (x4) with STS- Elecnova",
+      "notes": "I&C pending",
       "completed": false,
       "completedOn": ""
     },
@@ -169,8 +169,8 @@
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "522kWh WG",
-      "notes": "Supply is pending. It will be reached in Dec. (Oct 28th)",
+      "sku": "522W",
+      "notes": "Supply is pending. ",
       "completed": false,
       "completedOn": ""
     },
@@ -199,12 +199,12 @@
       "name": "Sunsure Energy (4)",
       "capacity": "1672",
       "hoto": "KB",
-      "diligence": "",
-      "supply": "",
-      "installation": "",
+      "diligence": "✓",
+      "supply": "✓",
+      "installation": "✓",
       "commissioning": "",
       "sku": "418H (x4)",
-      "notes": "Supply is pending.",
+      "notes": "Commissioning Pending",
       "completed": false,
       "completedOn": ""
     },
@@ -300,13 +300,13 @@
       "closedOn": "",
       "name": "Sunsure Energy (5)",
       "capacity": "1254",
-      "hoto": "",
-      "diligence": "",
-      "supply": "",
-      "installation": "",
+      "hoto": "✓",
+      "diligence": "✓",
+      "supply": "✓",
+      "installation": "✓",
       "commissioning": "",
       "sku": "418H x3",
-      "notes": "",
+      "notes": "Commissioning Pending",
       "completed": false,
       "completedOn": ""
     },
@@ -318,12 +318,12 @@
       "name": "DMart",
       "capacity": "261",
       "hoto": "✓",
-      "diligence": "",
-      "supply": "",
+      "diligence": "✓",
+      "supply": "✓",
       "installation": "",
       "commissioning": "",
       "sku": "261E",
-      "notes": "",
+      "notes": "Commissioning Pending",
       "completed": false,
       "completedOn": ""
     },
@@ -538,8 +538,8 @@
       "closedOn": "02.12.26",
       "name": "Walmart",
       "capacity": "261kWh",
-      "hoto": "",
-      "diligence": "",
+      "hoto": "✓",
+      "diligence": "✓",
       "supply": "",
       "installation": "",
       "commissioning": "",
@@ -561,7 +561,7 @@
       "installation": "",
       "commissioning": "",
       "sku": "418W",
-      "notes": "",
+      "notes": "with 125kW PCS",
       "completed": false,
       "completedOn": ""
     }
