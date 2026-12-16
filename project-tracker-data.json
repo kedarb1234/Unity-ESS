@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T12:11:18.338Z",
+    "updatedAt": "2026-12-16T12:14:27.503Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -160,7 +160,7 @@
     {
       "id": "p11",
       "status": "✓",
-      "site": "?",
+      "site": "Nashik, MH",
       "closedOn": "22.09.26",
       "name": "Polaris Energy",
       "capacity": "522",
@@ -245,7 +245,7 @@
     {
       "id": "pmvrt1qzohcok",
       "status": "✓",
-      "site": "Bhamastar",
+      "site": "Bhamastar, MH",
       "closedOn": "",
       "name": "Rays (ARAMS Textile)",
       "capacity": "2508",
@@ -262,7 +262,7 @@
     {
       "id": "pmvrt2jvhk5el",
       "status": "✓",
-      "site": "Bhamatsar",
+      "site": "Bhamatsar, MH",
       "closedOn": "",
       "name": "Rays (Ranjan Polymers)",
       "capacity": "1254",
@@ -279,7 +279,7 @@
     {
       "id": "pmvrt3akl22pp",
       "status": "✓",
-      "site": "Kolayat",
+      "site": "Kolayat, RJ",
       "closedOn": "",
       "name": "Rays (Zetwerk Mfg)",
       "capacity": "2090",
@@ -296,7 +296,7 @@
     {
       "id": "pmvrt9eadveg1",
       "status": "✓",
-      "site": "Mundsar",
+      "site": "Mundsar, RJ",
       "closedOn": "",
       "name": "Sunsure Energy (5)",
       "capacity": "1254",
@@ -313,7 +313,7 @@
     {
       "id": "pmvrtadtinlx2",
       "status": "✓",
-      "site": "Bhukum",
+      "site": "Bhukum, MH",
       "closedOn": "28.10.26",
       "name": "DMart",
       "capacity": "261",
@@ -330,7 +330,7 @@
     {
       "id": "pmvrtd6rf1slo",
       "status": "✓",
-      "site": "Nagpur",
+      "site": "Nagpur, MH",
       "closedOn": "",
       "name": "Dexler (ADB)(Maha Metro)",
       "capacity": "4180",
@@ -347,7 +347,7 @@
     {
       "id": "pmvrtefetcuts",
       "status": "✓",
-      "site": "Nagpur",
+      "site": "Nagpur, MH",
       "closedOn": "",
       "name": "Dexler (ADB/ Maha Metro)",
       "capacity": "1566",
