@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-18T08:19:23.825Z",
+    "updatedAt": "2026-12-18T08:21:22.706Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -635,7 +635,7 @@
       "id": "i6",
       "sku": "261E",
       "remarks": "8 arriving tomorrow, 8 on the 30th",
-      "stock": 16
+      "stock": 2
     },
     {
       "id": "i7",
@@ -649,14 +649,11 @@
     "p11",
     "p4",
     "p8",
-    "p6",
-    "p10",
     "p13",
     "p14",
     "pmvrt1qzohcok",
     "pmvrt2jvhk5el",
-    "pmvrt3akl22pp",
-    "pmvrtadtinlx2"
+    "pmvrt3akl22pp"
   ],
   "allocations": {
     "i1": {
@@ -675,11 +672,7 @@
     "i5": {
       "p14": 2
     },
-    "i6": {
-      "p6": 1,
-      "p10": 4,
-      "pmvrtadtinlx2": 1
-    },
+    "i6": {},
     "i7": {
       "p8": 3
     }
