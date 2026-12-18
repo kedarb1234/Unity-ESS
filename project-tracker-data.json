@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T12:20:55.421Z",
+    "updatedAt": "2026-12-18T08:19:23.825Z",
     "updatedBy": "Kedar"
   },
   "projects": [
@@ -571,13 +571,30 @@
       "site": "",
       "closedOn": "",
       "name": "Bijlee (Metlok)",
-      "capacity": "261",
+      "capacity": "522",
       "hoto": "FB",
       "diligence": "",
       "supply": "",
       "installation": "",
       "commissioning": "",
-      "sku": "261E",
+      "sku": "261W x2",
+      "notes": "",
+      "completed": false,
+      "completedOn": ""
+    },
+    {
+      "id": "pmxspv0hfnzb0",
+      "status": "✓",
+      "site": "",
+      "closedOn": "",
+      "name": "BUB",
+      "capacity": "783",
+      "hoto": "",
+      "diligence": "",
+      "supply": "",
+      "installation": "",
+      "commissioning": "",
+      "sku": "261W x 3",
       "notes": "",
       "completed": false,
       "completedOn": ""
@@ -588,7 +605,7 @@
       "id": "i1",
       "sku": "418H",
       "remarks": "In Port",
-      "stock": 7
+      "stock": 14
     },
     {
       "id": "i2",
@@ -661,8 +678,10 @@
     "i6": {
       "p6": 1,
       "p10": 4,
-      "p8": 2,
       "pmvrtadtinlx2": 1
+    },
+    "i7": {
+      "p8": 3
     }
   }
 }
